@@ -1,0 +1,52 @@
+[
+  {
+    "original": 3378,
+    "compressed": 1878,
+    "ratio": 40.399873056172645,
+    "time": 0.005516767501831055,
+    "filename": "._temp_rle.txt",
+    "mode": "Combined",
+    "output": "C:\\Users\\Arcz\\Desktop\\compression_tool\\sample.txt.comb.bin"
+  },
+  {
+    "original": 3378,
+    "compressed": 1878,
+    "ratio": 40.399873056172645,
+    "time": 0.006058454513549805,
+    "filename": "C:\\Users\\Arcz\\Desktop\\compression_tool\\sample.txt",
+    "mode": "Combined",
+    "output": "C:\\Users\\Arcz\\Desktop\\compression_tool\\sample.txt.comb.bin"
+  },
+  {
+    "original": 1009,
+    "compressed": 561,
+    "ratio": 44.400396432111,
+    "time": 0.00197601318359375,
+    "filename": "C:\\Users\\Arcz\\Desktop\\compression_tool\\sample.txt",
+    "mode": "Huffman",
+    "output": "C:\\Users\\Arcz\\Desktop\\compression_tool\\sample.txt.huff"
+  },
+  {
+    "original": 1009,
+    "compressed": 561,
+    "ratio": 44.400396432111,
+    "time": 0.0036988258361816406,
+    "filename": "C:\\Users\\Arcz\\Desktop\\compression_tool\\sample.txt"
+  },
+  {
+    "original": 1318,
+    "compressed": 740,
+    "ratio": 43.854324734446124,
+    "time": 0.003772258758544922,
+    "filename": "C:\\Users\\Arcz\\Desktop\\compression_tool\\sample.txt"
+  },
+  {
+    "original": 1318,
+    "compressed": 740,
+    "ratio": 43.854324734446124,
+    "time": 0.003229856491088867,
+    "filename": "C:\\Users\\Arcz\\Desktop\\compression_tool\\sample.txt",
+    "mode": "Huffman",
+    "output": "C:\\Users\\Arcz\\Desktop\\compression_tool\\sample.txt.huff"
+  }
+]

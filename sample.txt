@@ -1,0 +1,15 @@
+"Give text" can refer to two main things: sending a text message to communicate, or a fundraising method called "text-to-give" where a keyword is texted to a short number to make a donation. To send a text, you open a messaging app, select a recipient, type your message, and press send. To "text-to-give," a donor texts a unique keyword (like "DONATE") to a special phone number, and a donation is made, often through a link they receive. 
+How to send a text message
+Open the messaging app on your phone.
+Select the option to create a "new message".
+Enter the recipient's phone number or choose them from your contacts.
+Type your message using the on-screen keyboard.
+Press the "send" button. 
+How "text-to-give" works
+A donor texts a unique keyword (e.g., "DONATE") to a specific short code number.
+They receive a text message in response, which often contains a link to a donation page.
+The donor clicks the link and completes the donation process, which is secure when using a reliable platform.What would impress even more?
+Share your stats for varied files—highly repetitive text, large logs, random text.
+Mention your tool’s speed and resource efficiency.
+Show how “auto mode” picks the best algorithm for each file!
+Compare your results to standard tools (like ZIP or gzip, if desired).
